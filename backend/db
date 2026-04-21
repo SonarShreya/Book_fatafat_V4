@@ -1,0 +1,10 @@
+import mongoose from 'mongoose';// MongoDB Connection
+mongoose.connect(
+  "mongodb+srv://Bookfatafat_DB_RK:RSM%23%409834@bkfcluster.po2uzdw.mongodb.net/BookFatafatDB?appName=BKFCluster",
+  { useNewUrlParser: true, useUnifiedTopology: true }
+)
+.then(() => console.log("MongoDB Connected"))
+.catch((err) => {
+  console.error("MongoDB Connection Error:", err);
+  console.error("Error details:", err.stack);
+});
